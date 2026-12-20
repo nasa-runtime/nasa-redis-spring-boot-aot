@@ -35,14 +35,14 @@ The adapter reads bean types without creating beans or connecting to Redis. Exis
 ## Compatibility and installation
 
 - JDK 21+, Spring Boot 3.5.x / Spring Framework 6.2.x
-- `nasa-redis` 2.0.2
+- `nasa-redis` 2.0.4
 - `nasa-core-spring-boot-aot` 1.0.4 as a transitive dependency
 
 ```xml
 <dependency>
     <groupId>io.github.nasa-runtime</groupId>
     <artifactId>nasa-redis-spring-boot-aot</artifactId>
-    <version>2.0.2</version>
+    <version>2.0.4</version>
 </dependency>
 ```
 

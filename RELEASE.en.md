@@ -13,9 +13,9 @@
 ```bash
 mvn clean verify
 mvn package
-jar tf target/nasa-redis-spring-boot-aot-2.0.2.jar
-jar tf target/nasa-redis-spring-boot-aot-2.0.2-sources.jar
-jar tf target/nasa-redis-spring-boot-aot-2.0.2-javadoc.jar
+jar tf target/nasa-redis-spring-boot-aot-2.0.4.jar
+jar tf target/nasa-redis-spring-boot-aot-2.0.4-sources.jar
+jar tf target/nasa-redis-spring-boot-aot-2.0.4-javadoc.jar
 ```
 
 Inspect `META-INF/spring/aot.factories`, native-image properties, implementation classes, READMEs, and licenses
